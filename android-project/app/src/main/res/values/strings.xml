@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EMS</string>
+    <string name="dashboard">Home</string>
+    <string name="students">Students</string>
+    <string name="attendance">Attendance</string>
+    <string name="fees">Fees</string>
+    <string name="results">Results</string>
+    <string name="study_planner">Planner</string>
+    <string name="curriculum_subjects">Class &amp; Subjects</string>
+    <string name="timetable">Timetable</string>
+    <string name="notices">Notices</string>
+    <string name="staff">Staff &amp; Teachers</string>
+    <string name="reports">Reports</string>
+    <string name="settings">Settings</string>
+    <string name="about_ems">About EMS</string>
+</resources>

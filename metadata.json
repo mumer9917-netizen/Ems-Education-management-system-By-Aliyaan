@@ -1,0 +1,6 @@
+{
+  "name": "Ignite Science Academy",
+  "description": "Ignite Science Academy v3.0 — Complete offline-first Multi-Academy Management System & Android Jetpack Compose APK project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

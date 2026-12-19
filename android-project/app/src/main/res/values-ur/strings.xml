@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ای ایم ایس</string>
+    <string name="dashboard">ہوم</string>
+    <string name="students">طلباء</string>
+    <string name="attendance">حاضری</string>
+    <string name="fees">فیس</string>
+    <string name="results">نتائج</string>
+    <string name="study_planner">پلانر</string>
+    <string name="curriculum_subjects">کلاس اور مضامین</string>
+    <string name="timetable">ٹائم ٹیبل</string>
+    <string name="notices">نوٹس بورڈ</string>
+    <string name="staff">اساتذہ / سٹاف</string>
+    <string name="reports">رپورٹس</string>
+    <string name="settings">ترتیبات</string>
+    <string name="about_ems">ای ایم ایس کے بارے میں</string>
+</resources>
